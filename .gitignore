@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+
+# Server folder
+server/
+
+# Env files
+.env
+.env.local
+
+# Build files
+dist/
+
+baby-shop-apps-firebase-adminsdk-fbsvc-8551f92226.json
